@@ -6,6 +6,14 @@
 - Facebook
 - Shopee—MY
 
+## 直接使用
+
+团队网址：
+
+https://leonmarketing52-arch.github.io/mcs-blasting-dashboard-site/
+
+网站可以公开访问，但使用者填写的数据只保存在自己的浏览器。请勿在 GitHub 代码或 CSV 文件中提交顾客个人资料。
+
 ## 主要功能
 
 - 根据目标销售额、预计 AOV、转化率与目标 ROAS，倒推所需订单、Blasting 人数和最高预算。
@@ -75,4 +83,3 @@
 - 主分支：`main`
 - 入口文件：`index.html`
 - 维护者：`leonmarketing52-arch`
-
